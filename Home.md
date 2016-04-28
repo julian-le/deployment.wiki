@@ -9,7 +9,7 @@ Prerequisites:
 To install Apache, type this command:
 $ sudo apt-get install apache2
 
-# Install Passenger
+## # Install Passenger
 First, intstall the PGP key for the repository server
 $ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 561F9B9CAC40B2F7
 
